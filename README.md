@@ -44,7 +44,7 @@ The RAG architecture retrieves relevant information and provides it as context t
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AI-Powered-Research-Paper-Search-Engine.git
+git clone https://github.com/AmiraliAfshariyan/AI-Powered-Research-Paper-Search-Engine.git
 ```
 
 2. Navigate to the project directory:
@@ -64,7 +64,7 @@ pip install -r requirements.txt
 5. Download the required Qwen model using Ollama:
 
 ```bash
-ollama pull YOUR_QWEN_MODEL
+ollama pull qwen2.5:3b
 ```
 
 6. Run the application using the provided startup script or the appropriate Python entry point.
